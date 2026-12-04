@@ -1,8 +1,8 @@
 # The World in a Day — Thursday 3 December 2026
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-news--image--20261203-blue)](https://make.fun/bounty/news-image-20261203)
-[![Prize $100](https://img.shields.io/badge/prize-%24100-gold)](https://make.fun/bounty/news-image-20261203)
-[![Date — Thu 3 Dec 2026](https://img.shields.io/badge/date-Thu%203%20Dec%202026-red)](https://make.fun/bounty/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/rz7mong/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/rz7mong/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 One 1024×1024 page summarising the world news of **Thursday 3 December
 2026** — 34 stories, every one of which happened or was first reported
